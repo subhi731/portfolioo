@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Surbhi Soni | Portfolio</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: #e2e8f0;
+  font-size: 22px;
+  background: linear-gradient(120deg, #020617, #0f172a, #1e293b);
+  background-size: 200% 200%;
+  animation: softBG 15s ease infinite;
+}
+
+@keyframes softBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 25px 70px;
+}
+nav a {
+  color: #e2e8f0;
+  margin-left: 25px;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 150px 20px;
+}
+.hero img {
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  border: 3px solid #38bdf8;
+}
+.hero h1 {
+  font-size: 80px;
+}
+.hero span { color: #38bdf8; }
+.hero p {
+  font-size: 32px;
+  color: #94a3b8;
+}
+
+/* Sections */
+section {
+  padding: 90px 120px;
+}
+h2 {
+  font-size: 42px;
+  color: #38bdf8;
+}
+
+/* Cards */
+.card {
+  background: rgba(255,255,255,0.05);
+  padding: 35px;
+  margin: 30px 0;
+  border-radius: 18px;
+}
+.card h3 { font-size: 30px; }
+.card p, li { font-size: 22px; }
+
+/* Skills */
+.bar {
+  background: #1e293b;
+  border-radius: 20px;
+}
+.progress {
+  height: 14px;
+  background: #38bdf8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  body { font-size: 18px; }
+  section { padding: 50px 20px; }
+  .hero h1 { font-size: 45px; }
+  .hero p { font-size: 20px; }
+  h2 { font-size: 28px; }
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h3>Surbhi</h3>
+  <div>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <img src="profile.jpg">
+  <h1>Hi, I'm <span>Surbhi Soni</span></h1>
+  <p>Software Developer Consultant</p>
+</div>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>Motivated Software Developer with strong knowledge of web development, cloud computing, and AI-based applications.</p>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="card">
+    <h3>Software Developer Consultant</h3>
+    <p>Scribai Pvt. Ltd. | Jan 2026 – Present</p>
+    <ul>
+      <li>Working on web and AI-based application development</li>
+      <li>Developing backend APIs</li>
+      <li>Building scalable solutions</li>
+    </ul>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="card">
+    <h3>LiDAR SaaS Platform</h3>
+    <p>Cloud-based platform for processing and visualizing 3D LiDAR data.</p>
+  </div>
+
+  <div class="card">
+    <h3>Pixel to Action</h3>
+    <p>AI system converting image data into meaningful actions using machine learning.</p>
+  </div>
+
+  <div class="card">
+    <h3>Patient Management System</h3>
+    <p>System for managing patient records, appointments, and medical history.</p>
+  </div>
+
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <p>Java, Python, JavaScript</p>
+  <p>React, Node.js</p>
+  <p>MySQL, PostgreSQL</p>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="card">
+    <p>MCA – LNCT University (2023–2025) | 8.4 CGPA</p>
+    <p>BCA – Vinoba Bhave University (2019–2022) | 8.13 CGPA</p>
+    <p>12th – DAV Public School (2019) | 70%</p>
+    <p>10th – Munam Public School (2017) | 9.4 CGPA</p>
+  </div>
+</section>
+
+<section id="certifications">
+  <h2>Certifications</h2>
+  <div class="card">
+    <p>Cybersecurity – Coursera</p>
+    <p>Python Programming – Coursera</p>
+    <p>Java – Briztech Pvt. Ltd.</p>
+    <p>AWS Cloud Fundamentals</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: sonisurbhi7031@gmail.com</p>
+  <p>Phone: 9431534740</p>
+  <p>
+    GitHub: github.com/subhi731 <br>
+    LinkedIn: linkedin.com/in/surbhi-soni-a354b1341
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 Surbhi Soni</p>
+</footer>
+
+</body>
+</html>
